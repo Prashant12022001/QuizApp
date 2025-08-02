@@ -7,4 +7,6 @@ import java.util.List;
 
 public interface QuestionDao extends JpaRepository<Question, Integer> {
     List<Question> findByCategory(String category);
+
+
 }
